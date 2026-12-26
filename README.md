@@ -192,6 +192,7 @@ _Related_
 
 _Supplement_
 - `20260211_PBM_scan/` — PBM-based motif affinity analysis. Used published UniPROBE 8-mer Z-scores for KLF1 (UP00599), POU5F1 (UP01610) and SOX2 (UP01612). Identified instances in the top 1% of PBM scores, filtered by xOSK ChromBPNet contribution scores, and compared affinities across COC/E1–3 and E-ON peak sets. [[commit](https://github.com/kundajelab/scATAC-reprog/tree/08fa1ed2b4ad3dbf2729f1716af787def05b1b4b/src/figures_factory/Fig5/20260211_PBM_scan)]
+- `20260215_saturation_binding/` — Pseudo-binding saturation curves using normalized fraction of reads as an alternative to ChromVAR deviations. Stratified newly accessible xOSK peaks by OCT-SOX and KLF motif affinity, computed mean fraction of reads per cell state, and min-max normalized across states for each affinity bin. [[commit](https://github.com/kundajelab/scATAC-reprog/tree/552ef2bc011dec6e406ec2ea5154d544e6966f91/src/figures_factory/Fig5/20260215_saturation_binding)]
 - `VortextPlotsESC.ipynb`: Plot with GSE101074 integration. Plotted fibroblast, pre-iPSC and iPSC signal at naive and primed specific ESC peaks borrowed from GSE101074. [[commit](https://github.com/kundajelab/scATAC-reprog/blob/f11f39ae1af3ffcf8cce8dd3a907e40b93d01afd/src/figures_factory/Fig3/VortexPlotsESC.ipynb)]
 
 _Related_
