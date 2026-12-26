@@ -191,6 +191,7 @@ _Related_
 - `ChromVAR_affinity_expr_companion.ipynb`: Per cluster log expression for OSK. [[commit](https://github.com/kundajelab/scATAC-reprog/blob/2b07b9f32044fe2cf89d22d4a8fcd5922487e8b2/src/figures_factory/Fig5/ChromVAR_affinity_expr_companion.ipynb)]
 
 _Supplement_
+- `20260211_PBM_scan/` — PBM-based motif affinity analysis. Used published UniPROBE 8-mer Z-scores for KLF1 (UP00599), POU5F1 (UP01610) and SOX2 (UP01612). Identified instances in the top 1% of PBM scores, filtered by xOSK ChromBPNet contribution scores, and compared affinities across COC/E1–3 and E-ON peak sets. [[commit](https://github.com/kundajelab/scATAC-reprog/tree/08fa1ed2b4ad3dbf2729f1716af787def05b1b4b/src/figures_factory/Fig5/20260211_PBM_scan)]
 - `VortextPlotsESC.ipynb`: Plot with GSE101074 integration. Plotted fibroblast, pre-iPSC and iPSC signal at naive and primed specific ESC peaks borrowed from GSE101074. [[commit](https://github.com/kundajelab/scATAC-reprog/blob/f11f39ae1af3ffcf8cce8dd3a907e40b93d01afd/src/figures_factory/Fig3/VortexPlotsESC.ipynb)]
 
 _Related_
