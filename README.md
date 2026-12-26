@@ -89,6 +89,7 @@ _Supplement_
     - `figures_factory/ExprPlots.ipynb`: Expression plots per gene [[commit](https://github.com/kundajelab/scATAC-reprog/blob/4b75ba985e3cc199aac2c264b8a183ebf4797ee1/src/figures_factory/ExprPlots.ipynb)]
     - `Expr_ChromVAR_collate.ipynb`: collate expression and ChromVAR plots [[commit](https://github.com/kundajelab/scATAC-reprog/blob/57b981a0c3fd85f2f49e5435d52c4ebe45f5d031/src/figures_factory/Fig2/Expr_ChromVAR_collate.ipynb)]   
 - `OSKM_States.ipynb`: k-means based on OSKM expression only [[commit](https://github.com/kundajelab/scATAC-reprog/blob/3bf9bdda6b74fb48d5b90c0e69a52af45be67195/src/figures_factory/Fig2/OSKM_States.ipynb)]
+- `20260215_OSKM_States_recolor.ipynb` updates the colors of the eight OSKM expression states in Fig 2d to improve contrast. [[commit](https://github.com/kundajelab/scATAC-reprog/blob/34e41f6d5bf19368b3a5083ec1b97e87abb0ee41/src/figures_factory/Fig2/20260215_OSKM_States_recolor.ipynb)] [[pdf](https://github.com/kundajelab/scATAC-reprog/blob/34e41f6d5bf19368b3a5083ec1b97e87abb0ee41/src/figures_factory/Fig2/subfigs/20260216_OSKM_states.pdf)]
 
 _Supplement_
 - `Per_state_expr.ipynb`: Per cell state normalised expression box-plots. For box-plots, log expressions are min-max normalised per gene to 0-0.99 quantiles [[commit](https://github.com/kundajelab/scATAC-reprog/blob/45ee710e06868f6d19ce9e503bfc20cf62f45bf4/src/figures_factory/Fig2/Per_state_expr.ipynb)]
